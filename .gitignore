@@ -1,0 +1,25 @@
+# Environment variables — never commit real secrets
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Seeded/local storage (custom-backend writes real files here on seed)
+custom-backend/storage/*
+!custom-backend/storage/.gitkeep
