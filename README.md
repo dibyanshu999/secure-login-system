@@ -55,10 +55,14 @@ npm install
 Create the database once (via `psql` or pgAdmin):
 
 ```sql
+During installing postgre: username: postgres
+                           password:YOUR_PASSWORD
+                           port:5432
 CREATE DATABASE secure_login;
+
 ```
 
-Create tables:
+Create tables in the database using node:
 
 ```bash
 node init-db.js
